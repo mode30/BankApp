@@ -2,20 +2,6 @@
 
 A simple command-line banking application written in Go. Supports basic account operations — withdrawal and deposit — with structured error handling and a clean package layout.
 
----
-
-## Project Structure
-
-```
-bankApp/
-├── go.mod
-├── bankApp.go        # entry point, Bank struct definition
-├── userService.go    # withdrawal and deposit logic
-├── shared/
-│   └── shared.go     # shared state (account balance)
-└── userInput/
-    └── userInput.go  # reads and trims user input from stdin
-```
 
 ---
 
